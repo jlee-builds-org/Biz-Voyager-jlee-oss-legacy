@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T21:47:33.700060+00:00",
-  "consecutive_failures": 912,
+  "updated_at": "2026-11-30T03:28:44.071595+00:00",
+  "consecutive_failures": 913,
   "last_result": "failure",
   "hold_reason": "",
-  "run_url": "https://github.com/jlee-builds-org/Biz-Voyager-jlee-oss-legacy/actions/runs/46314092224",
+  "run_url": "https://github.com/jlee-builds-org/Biz-Voyager-jlee-oss-legacy/actions/runs/46347298342",
   "seeded_from": "local_validated_runtime_284"
 }
